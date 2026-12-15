@@ -22,21 +22,27 @@ expo-env.d.ts
 .metro-health-check*
 
 # debug
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macOS
+# OS / editors
 .DS_Store
+Thumbs.db
+.idea/
 *.pem
 
+# local Claude Code settings
+.claude/settings.local.json
+
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
-example
 
 # generated native folders
 /ios
